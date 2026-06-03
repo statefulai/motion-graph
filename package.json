@@ -1,0 +1,27 @@
+{
+  "name": "@statefulai/motion-graph",
+  "version": "0.1.0",
+  "description": "把技术解释内容编译成 animated SVG — 步骤演示、产品 Demo、架构流、Agent 工作流",
+  "main": "SKILL.md",
+  "keywords": [
+    "skill",
+    "animated-svg",
+    "motion",
+    "diagram",
+    "demo",
+    "technical-diagram",
+    "claude-code",
+    "codex",
+    "copilot",
+    "cursor",
+    "agent-skill",
+    "chinese"
+  ],
+  "author": "statefulai",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/statefulai/motion-graph.git"
+  },
+  "homepage": "https://github.com/statefulai/motion-graph#readme"
+}
